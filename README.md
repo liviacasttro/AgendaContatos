@@ -531,21 +531,6 @@ Durante o desenvolvimento deste projeto, foram trabalhados os seguintes conhecim
 
 ---
 
-## 🔮 Possíveis Melhorias Futuras
-
-- [ ] Finalizar a configuração da conexão com MySQL.
-- [ ] Realizar testes de integração com o banco de dados.
-- [ ] Implementar validação de números de telefone.
-- [ ] Implementar validação de endereços de e-mail.
-- [ ] Desenvolver uma interface gráfica com JavaFX.
-- [ ] Adicionar categorias de contatos.
-- [ ] Implementar contatos favoritos.
-- [ ] Adicionar filtros de pesquisa.
-- [ ] Implementar exportação e importação de contatos.
-- [ ] Aprimorar o tratamento de erros.
-- [ ] Desenvolver testes automatizados.
-
----
 
 ## 🎓 Contexto Acadêmico
 
